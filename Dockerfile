@@ -4,7 +4,7 @@ FROM ollama/ollama:latest
 WORKDIR /app
 
 # Copy the training data, modelfile, build script, and initialization script
-COPY TRAINING_DATA.md /app/
+COPY TRAINING-DATA.md /app/
 COPY Modelfile /app/
 COPY build_modelfile.sh /app/
 COPY init.sh /app/
