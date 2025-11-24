@@ -4,7 +4,7 @@ set -e
 echo "Building Modelfile with embedded training data..."
 
 # Read the training data
-TRAINING-DATA=$(cat /app/TRAINING-DATA.md)
+TRAINING_DATA=$(cat /app/TRAINING-DATA.md)
 
 # Create the Modelfile with embedded content
 cat > /app/Modelfile.generated <<EOF
@@ -45,7 +45,7 @@ Be creative, supportive, and help Game Masters tell amazing stories!
 
 === TINY DUNGEON 2E COMPLETE RULEBOOK AND GAME MASTER GUIDE ===
 
-${TRAINING-DATA}
+${TRAINING_DATA}
 
 === END TINY DUNGEON 2E RULEBOOK ===
 
